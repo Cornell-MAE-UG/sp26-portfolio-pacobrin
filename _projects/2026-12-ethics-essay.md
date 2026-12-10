@@ -6,9 +6,6 @@ technologies:
 image: /assets/images/boeing_737.jpg
 ---
 
-
-# To Build Something That Can Be Trusted
-
 # To Build Something That Can Be Trusted
 
 When I board an airplane, I do not question the engineering decisions that went into its development. I do not ask whether the engineers followed the appropriate standards, whether the pilots were adequately trained, or whether the regulators independently evaluated the safety of the aircraft. Instead, I place an immense amount of trust in a group of people that I have never met. As an engineering student, I have spent the past few years learning how to become one of those people, but it was not until this semester that I really began to consider the magnitude of that responsibility.
