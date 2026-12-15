@@ -45,8 +45,6 @@ validate our design decisions against computational predictions.
 
 ## Project Figures
 
-## Project Figures
-
 ![Optimized blade CAD model]({{ "/assets/images/blade_cad.jpg" | relative_url }}){: .inline-image}
 
 *Figure 1. Final optimized blade geometry featuring variable chord length and pitch distributions.*
