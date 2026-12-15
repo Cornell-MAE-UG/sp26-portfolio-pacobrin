@@ -45,31 +45,16 @@ validate our design decisions against computational predictions.
 
 ## Project Figures
 
-<div style="text-align: center;">
-  <img src="/assets/images/blade_cad.png" 
-       alt="Optimized wind turbine blade CAD model" 
-       width="75%">
-  <p><em>Final blade geometry featuring optimized chord and pitch 
-  distributions.</em></p>
-</div>
+## Project Figures
 
-<div style="text-align: center;">
-  <img src="/assets/images/blade_setup.jpg" 
-       alt="Wind tunnel experimental setup" 
-       width="75%">
-  <p><em>Experimental setup used to evaluate turbine performance 
-  under variable wind conditions.</em></p>
-</div>
+![Optimized blade CAD model]({{ "/assets/images/blade_cad.jpg" | relative_url }}){: .inline-image}
 
-<div style="text-align: center;">
-  <img src="/assets/images/power_curve_comparison.jpg" 
-       alt="Experimental power curve comparison" 
-       width="85%">
-  <p><em>Experimental power curves demonstrating a 158% increase 
-  in maximum measured power over the baseline blade at 4.5 m/s.</em></p>
-</div>
+*Figure 1. Final optimized blade geometry featuring variable chord length and pitch distributions.*
 
-## Technical Skills 
+![Experimental power curves]({{ "/assets/images/power_curves.jpg" | relative_url }}){: .inline-image}
 
-Fluid Mechanics | Computational Modeling | Aerodynamic Optimization | 
-Experimental Design | Data Analysis | Engineering Problem Formulation
+*Figure 2. Experimental power curves across three wind velocities, demonstrating a maximum measured power output of 1.47 W at 847 RPM.*
+
+![Baseline vs optimized blade]({{ "/assets/images/power_curve_comparison.jpg" | relative_url }}){: .inline-image}
+
+*Figure 3. Experimental comparison of baseline and optimized blade performance, demonstrating a 158% increase in maximum measured power at 4.5 m/s.*
